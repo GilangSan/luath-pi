@@ -1,0 +1,8 @@
+node_modules/
+*.log
+*.tgz
+.env*
+.luath/
+.pi/
+auth.json
+.DS_Store

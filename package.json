@@ -1,0 +1,30 @@
+{
+  "name": "luath-pi",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "luath": "./cli.mjs"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "1.12.0"
+  },
+  "version": "0.1.0",
+  "description": "Run the Pi coding agent with Luath Router and browser sign-in.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GilangSan/luath-pi.git"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "login.mjs",
+    "README.md",
+    "docs"
+  ]
+}
